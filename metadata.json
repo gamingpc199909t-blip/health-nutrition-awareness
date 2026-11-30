@@ -1,0 +1,6 @@
+{
+  "name": "HealthyLife",
+  "description": "Community Health & Nutrition Awareness Platform — Eat Healthy, Stay Active, Live Better.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
